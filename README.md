@@ -4,7 +4,7 @@
 
 An MCP server that turns broken JSON from language models into valid JSON. It is **deterministic**: no LLM calls, no network access, no API key, and the same input always gives the same output. It never invents data. When there is no JSON in the input, it says so instead of making something up.
 
-It is available on Smithery as [`markusisaksson/llm-json-fixer`](https://smithery.ai/servers/markusisaksson/llm-json-fixer).
+It is registered in the Smithery registry as `markusisaksson/llm-json-fixer`. The public catalog page (`https://smithery.ai/servers/markusisaksson/llm-json-fixer`) returned 404 on 1 December 2026, after Smithery began branding as part of Arcade, so install from GitHub as shown below rather than from that catalog link.
 
 ## Tools
 
@@ -35,7 +35,7 @@ repair_json(text="Sure! ```json\n{'name': 'Ada', tags: ['x',], ok: True, // note
 
 ## Benchmark
 
-All servers I could find on Smithery for JSON repair or validation were tried on **2026-10-15** through Smithery Connect. Four could be called and returned results:
+All servers I could find on Smithery for JSON repair or validation were tried on **2026-10-15** through Smithery Connect. Four could be called and returned results. On 1 December 2026 those catalog pages (and this project's catalog page) returned 404; the table below is the 15 October 2026 run, kept as a historical comparison:
 - [jsonaut](https://smithery.ai/servers/progamerplayzyt97/jsonaut)
 - [bristlecone-logic](https://smithery.ai/servers/joshua-wkl4/bristlecone-logic)
 - [jsonmend](https://smithery.ai/servers/mike-tusa/jsonmend)
@@ -72,7 +72,7 @@ The corpus and held-out set are in [`tests/data`](tests/data); generator, scorin
 
 ## Install
 
-Through Smithery, or locally with [uv](https://docs.astral.sh/uv/):
+Locally with [uv](https://docs.astral.sh/uv/):
 
 ```json
 { "mcpServers": { "llm-json-fixer": { "command": "uvx", "args": ["--from", "git+https://github.com/MarkusIsaksson1982/llm-json-fixer", "llm-json-fixer"] } } }
